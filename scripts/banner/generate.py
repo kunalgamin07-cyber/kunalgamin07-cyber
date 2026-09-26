@@ -42,7 +42,7 @@ ROWS = [
     ("Core.Database", "MongoDB · Postgres · Supabase"),
     ("Core.Infra", "Vercel · Docker · GitHub Actions"),
     ("Grid.Mail", "kunalgamin07@gmail.com"),
-    ("Grid.LinkedIn", "/in/kunal-amin"),
+    ("Grid.LinkedIn", "/in/kunalamin26"),
     ("Grid.GitHub", "kunalgamin07-cyber"),
     ("Grid.X", "@kunalgamin07"),
 ]

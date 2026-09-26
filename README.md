@@ -18,7 +18,7 @@
 <br>
 
 <!-- SOCIALS -->
-<a href="https://www.linkedin.com/in/kunal-amin/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/kunalamin26"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;&nbsp;
 <a href="https://github.com/kunalgamin07-cyber"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=aa9bef" alt="GitHub"></a>&nbsp;&nbsp;
 <a href="mailto:kunalgamin07@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=aa9bef" alt="Email"></a>
 
@@ -38,6 +38,7 @@ I build intelligent systems, machine learning models, and high-impact web applic
 
 - 🤖 **AI & ML Developer**: specialized in Machine Learning, Deep Learning, and Generative AI applications.
 - 🌿 **Creator of EcoRescue AI**: AI-powered industrial machinery resale & ESG carbon audit platform featuring ML price prediction & Gemini vector matchmaking.
+- 🌐 **Web Developer & Architect**: Built official web portals for organizations including **[SDDD](https://www.sdddevasthana.org)** and **[BMOKKOOTA](https://www.bmokkoota.org)**.
 - ⚡ **Full-Stack & Backend Systems**: building fast APIs with FastAPI, Node.js, and interactive frontends using React, Vite, and Tailwind CSS.
 - 🌱 **My mission:** create intelligent, scalable solutions that solve real-world problems and deliver real value.
 - 💬 Talk to me about **Artificial Intelligence, Machine Learning, Web Engineering, and Open Source**.
