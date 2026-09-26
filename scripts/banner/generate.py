@@ -30,21 +30,21 @@ TRAVELLER_COUNT = 900
 SEED = 314159
 
 ROWS = [
-    ("Subject", "Emmi"),
-    ("Role", "Blockchain Engineer · Tech Lead"),
-    ("Origin", "Bolivia"),
-    ("Education", "Community · LATAM"),
+    ("Subject", "Kunal"),
+    ("Role", "AI & ML Engineer · Tech Lead"),
+    ("Origin", "India"),
+    ("Education", "Computer Science & AIML"),
     ("Status", "Building + Learning + Shipping"),
-    ("ToolChain", "Sublime · Cursor · Git"),
-    ("Core.Lang", "TypeScript · Rust · Solidity"),
-    ("Core.Frontend", "React · Next.js · Three.js · Tailwind"),
-    ("Core.Backend", "Node · Python"),
-    ("Core.Database", "Postgres · Supabase"),
-    ("Core.Infra", "Vercel · Docker · AWS"),
-    ("Grid.Mail", "—"),
-    ("Grid.LinkedIn", "/in/emmi-aguilar-rivero"),
-    ("Grid.GitHub", "emmi-lili"),
-    ("Grid.X", "@emmcriptada"),
+    ("ToolChain", "VS Code · Cursor · Git"),
+    ("Core.Lang", "Python · TypeScript · C++"),
+    ("Core.Frontend", "React · Next.js · Vite · Tailwind"),
+    ("Core.Backend", "FastAPI · Node.js · Express"),
+    ("Core.Database", "MongoDB · Postgres · Supabase"),
+    ("Core.Infra", "Vercel · Docker · GitHub Actions"),
+    ("Grid.Mail", "kunalgamin07@gmail.com"),
+    ("Grid.LinkedIn", "/in/kunal-amin"),
+    ("Grid.GitHub", "kunalgamin07-cyber"),
+    ("Grid.X", "@kunalgamin07"),
 ]
 
 THEMES = {
@@ -282,9 +282,9 @@ def render_svg(
         '<svg xmlns="http://www.w3.org/2000/svg" '
         f'width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '
         'aria-labelledby="title desc">',
-        "<title id=\"title\">Emmi's live system profile</title>",
+        "<title id=\"title\">Kunal's live system profile</title>",
         '<desc id="desc">Animated terminal profile with a dithered portrait and '
-        "Rust, code, and Stellar silhouettes.</desc>",
+        "code, python, and AI silhouettes.</desc>",
         "<defs>",
         '<filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">'
         f'<feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="{t["shadow"]}" '
@@ -401,7 +401,7 @@ def render_svg(
             f'stroke="{t["chrome"]}"/>',
             f'<text x="1055" y="111" text-anchor="middle" fill="{t["chrome"]}" '
             'font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14" '
-            'font-weight="700">@emmi-lili</text>',
+            'font-weight="700">@kunalgamin07-cyber</text>',
         ]
     )
 
@@ -435,7 +435,7 @@ def render_svg(
             "● ALL SYSTEMS NOMINAL</text>",
             f'<text x="1128" y="548" text-anchor="end" fill="{t["muted"]}" '
             'font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11">'
-            "UTC-4 · LATAM NODE</text>",
+            "UTC+5:30 · INDIA NODE</text>",
             "</svg>",
         ]
     )

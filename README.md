@@ -11,20 +11,20 @@
 <br>
 
 <!-- NAME / TAGLINE - animated typing -->
-<a href="https://github.com/emmi-lili">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2600&pause=900&color=AA9BEF&center=true&vCenter=true&width=880&lines=Emmi+-+Blockchain+Engineer+%26+Tech+Lead;Architecture+of+Wallets+/+Rust+/+Digital+Assets+Infra;Building+here+since+Forever" alt="typing banner">
+<a href="https://github.com/kunalgamin07-cyber">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2600&pause=900&color=AA9BEF&center=true&vCenter=true&width=880&lines=Kunal+Ganesh+Amin+-+AI+%26+ML+Engineer;Machine+Learning+%2F+Generative+AI+%2F+Full-Stack;Building+intelligent+apps+with+impact" alt="typing banner">
 </a>
 
 <br>
 
-<!-- SOCIALS — LinkedIn stays brand blue (glyph vanishes on custom fills). Others themed. -->
-<a href="https://www.linkedin.com/in/emmi-aguilar-rivero/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;&nbsp;
-<a href="https://instagram.com/emmcriptada"><img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=aa9bef" alt="Instagram"></a>&nbsp;&nbsp;
-<a href="https://x.com/emmcriptada"><img src="https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=aa9bef" alt="X"></a>
+<!-- SOCIALS -->
+<a href="https://www.linkedin.com/in/kunal-amin/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;&nbsp;
+<a href="https://github.com/kunalgamin07-cyber"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=aa9bef" alt="GitHub"></a>&nbsp;&nbsp;
+<a href="mailto:kunalgamin07@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=aa9bef" alt="Email"></a>
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=emmi-lili&style=flat&color=aa9bef&label=profile+views" alt="profile views">
+<img src="https://komarev.com/ghpvc/?username=kunalgamin07-cyber&style=flat&color=aa9bef&label=profile+views" alt="profile views">
 
 </div>
 
@@ -33,23 +33,21 @@
 
 ## This is me :)
 
-Hi, I'm **Emmi**, blockchain engineer and tech lead, broadcasting from Bolivia 🇧🇴.
-I build the infrastructure that moves digital assets, and I'm a little obsessed with
-making sure regular people can use it without being afraid of it.
+Hi, I'm **Kunal Amin**, AI & ML engineer and full-stack developer, broadcasting from India 🇮🇳.
+I build intelligent systems, machine learning models, and high-impact web applications, with a strong focus on making advanced AI accessible and practical.
 
-- 🏦 **Technical Account Manager at [BitGo](https://www.bitgo.com)**: bridging the real world and crypto through institutional digital asset custody, wallets, and signing infrastructure.
-- ⭐ **Stellar Ambassador's program Country Lead** - Building the next amazing generation of DEVELOPERS. 
-- 🤖 Unapologetically obsessed with **AI and agents**. Mix that with blockchain and you get the perfect recipe, agents that can hold, move and verify value on their own.
-- 🎙️ Currently building my personal brand, **[@emmcriptada](https://instagram.com/emmcriptada)**: AI & Web3 explained in plain Spanish for people who never thought tech was for them.
-- 🌱 **My mission:** help people who want to become great and actually get there, through community, mentorship and shipping real things. 
-- 💬 Talk to me about **Web3 in LATAM** and you'll have my full attention.
+- 🤖 **AI & ML Developer**: specialized in Machine Learning, Deep Learning, and Generative AI applications.
+- 🌿 **Creator of EcoRescue AI**: AI-powered industrial machinery resale & ESG carbon audit platform featuring ML price prediction & Gemini vector matchmaking.
+- ⚡ **Full-Stack & Backend Systems**: building fast APIs with FastAPI, Node.js, and interactive frontends using React, Vite, and Tailwind CSS.
+- 🌱 **My mission:** create intelligent, scalable solutions that solve real-world problems and deliver real value.
+- 💬 Talk to me about **Artificial Intelligence, Machine Learning, Web Engineering, and Open Source**.
 <br>
 
 <div align="center">
 
-## my perfect stack`
+## my perfect stack
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,solidity,rust,python,postgres,tailwind,git,github,docker,vscode&perline=7" alt="tech stack">
+<img src="https://skillicons.dev/icons?i=python,cpp,ts,js,react,vite,nextjs,fastapi,nodejs,mongodb,postgres,tailwind,git,github,docker,vscode&perline=8" alt="tech stack">
 
 </div>
 
@@ -111,6 +109,6 @@ making sure regular people can use it without being afraid of it.
 
 <div align="center">
 
-<sub>` Build with love· @emmcriptada `</sub>
+<sub>` Build with love · @kunalgamin07-cyber `</sub>
 
 </div>
